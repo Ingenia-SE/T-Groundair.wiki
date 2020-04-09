@@ -42,7 +42,7 @@ Messages: http://gazebosim.org/msgs
 
 ***
 
-**Contact:** We thank and welcome any suggestion or comment about T-Groundair. Please use the [issues page](https://github.com/Ingenia-SE/T-Groundair/issues).
+We thank and welcome any suggestion or comment about T-Groundair. Please use the [issues page](https://github.com/Ingenia-SE/T-Groundair/issues).
 
 <p style="font-size: 0.9rem;font-style: italic;">The content of the T-Groundair wiki is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=ccsearch&atype=html" style="margin-right: 5px;">Creative Commons license CC BY 4.0</a>.
 
