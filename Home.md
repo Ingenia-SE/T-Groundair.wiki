@@ -32,6 +32,9 @@ Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently 
 [Gazebo Simulator Website](http://gazebosim.org)
 
 Tutorials: http://gazebosim.org/tutorials
+
 API: http://gazebosim.org/api
+
 SDF: http://gazebosim.org/sdf
+
 Messages: http://gazebosim.org/msgs
