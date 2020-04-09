@@ -23,7 +23,7 @@ ROS (Robot Operating System) provides libraries and tools to help software devel
 
 Tutorials: http://wiki.ros.org/ROS/Tutorials
 
-### Gazebo Simulator info
+### Gazebo Robot Simulator
 
 Gazebo is a multi-robot simulator by the Open Source Robotics Foundation released under the Apache 2 License. 
 
