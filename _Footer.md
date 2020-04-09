@@ -1,4 +1,4 @@
-T-Groundair is a PBL project of the course *INGENIA Systems Engineering* at ETS INgenieros Industriales of the Universidad Politécnica de Madrid. We thank and welcome any suggestion or comment about T-Groundair. Please use the [issues page](https://github.com/Ingenia-SE/T-Groundair/issues).
+T-Groundair is a PBL project of the course **INGENIA Systems Engineering** at **ETS Ingenieros Industriales** of the **Universidad Politécnica de Madrid**. We thank and welcome any suggestion or comment about T-Groundair. Please use the [issues page](https://github.com/Ingenia-SE/T-Groundair/issues).
 
 <p style="font-size: 0.9rem;font-style: italic;">The content of the T-Groundair wiki is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=ccsearch&atype=html" style="margin-right: 5px;">Creative Commons license CC BY 4.0</a>.
 
