@@ -4,6 +4,6 @@ A combination of Gazebo and ROS has been chosen to reach the objectives of the P
 
 ## Simulation sequence
 
-Once the start order is given by the user through server's basic interface, the first simulation phase is the drone's flight. For that purpose, a joint of calculated coordinates and orientations has been previously set and is given to the drone by the server. When the UAV reaches the partial target point, a new one is provided by the server. This sequence ends with the UAV returning home
+Once the start order is given by the user through server's basic interface, the first simulation phase is the drone's flight. For that purpose, a joint of calculated coordinates and orientations has been previously set and is given to the drone by the server. When the UAV reaches a partial target point, a new one is provided by the server. This sequence ends with the UAV returning home after having taken a representative image of the court.
 
-As a result, we got a working sequence which begins with a Server order. Later on, UAV begins receiving coordinates from a previously designed route in order to get to a point where a representative image of the tennis court can be taken. The balls are recognized and ordered attending to proximity to UGV criteria. Finally, UAV returns home and UGV begins its picking up labor.
+That image is sent to the server, where it is processed and the balls which have to be picked up are recognized. Having their position, they are ordered to create the shortest possible route for the UGV. The procedure for implementing those orders is similar to the one with the drone target points.
