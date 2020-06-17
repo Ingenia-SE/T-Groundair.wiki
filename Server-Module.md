@@ -4,6 +4,8 @@ Server module software files are contained inside _ros_gazebo_v1_ package. When 
 
 - **central_station.cc**, associated with the server ROS node. This node relates with UAV and UGV using a bidirectional topic structure with each one of the robots. The communication protocol is similar for both of them, receiving from server a new partial target point to move to when a confirmation from them of having reached the previous target is processed by server.
 
+While target points for UAV are always the same, the ones for UGV are calculated taking the data from the drone image. Balls positions are set as explained below, and later they are ordered attending their proximity to UGV.
+
 
 ## Image recognition
 
