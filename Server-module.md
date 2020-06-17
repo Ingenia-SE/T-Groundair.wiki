@@ -1,3 +1,0 @@
-## Image recognition
-
-The position of the balls which must be picked up by the UGV is identified with image recognition techniques. For that purpose, the computer vision library OpenCV is used. After receiving the image from the UAV, a color filter is applied in the first place. However, that’s not enough to identify the balls, as a similar color can be found in objects other than the balls. Thus, further size and form filters are also applied to remove all the noise in the image. Finally, the remaining pixels, corresponding to the balls in the photo taken by the drone, are grouped together and the position of each ball is registered.
