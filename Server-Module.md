@@ -2,7 +2,7 @@ Server module software files are contained inside _ros_gazebo_v1_ package. When 
 
 - **interface.cpp**, associated with the interface ROS node. It sends the start order to the simulation using the ROS topic _/interface_ and receives information of cycle ending using ROS topic _/central_ok_.
 
-- **central_station.cc**, associated with the server ROS node. This node relates with UAV and UGV using a bidirectional topic structure with each one of the robots. The communication protocol is similar for both of them, receiving from server a new partial target point to move to when a confirmation of having reached the previous target from them is processed by server.
+- **central_station.cc**, associated with the server ROS node. This node relates with UAV and UGV using a bidirectional topic structure with each one of the robots. The communication protocol is similar for both of them, receiving from server a new partial target point to move to when a confirmation from them of having reached the previous target is processed by server.
 
 
 ## Image recognition
