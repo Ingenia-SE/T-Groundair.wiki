@@ -4,12 +4,8 @@ This is the wiki of the T-Groundair project. This is the 2019-2020 project of IN
 
 ***
 
-## T-Groundair System
-
-### T-Groundair Operational Concept
-
-### T-Groundair Basic Design
-
+## Mission and Vision
+(Working on it)
 
 ***
 
