@@ -2,6 +2,9 @@
 The UAV module of system is based on two parts:
 * Bebop2 urdf model
 * Control Package
+
+***
+
 Both parts are integrated in this packages:
 * rotors_simulator
 * mav_comm
